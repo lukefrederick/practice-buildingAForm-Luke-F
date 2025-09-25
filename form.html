@@ -1,0 +1,85 @@
+<!-- ○ Full Name (Text Input)
+○ Email Address (Email Input)
+○ Password (Password Input for account verification)
+○ Feedback Category (Dropdown/Select Input)
+○ Preferred Contact Method (Radio Buttons)
+○ Additional Features of Interest (Checkboxes)
+○ Comments (Textarea)
+○ Submit Button (to send the data)
+
+Requirements:
+○ Use appropriate <label> elements for each input to improve
+accessibility.
+○ Group related inputs using <fieldset> and <legend>.
+○ Add placeholder text to guide users where applicable.
+○ Ensure required fields are marked using the required attribute. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="name">Name</label>
+        <input type="text" id="name-input" name="name-input" placeholder="Name" required />
+        <br>
+        <label for="email">Email </label>
+        <input type="email" id="email-input" name="email-input" placeholder="example@ex.com" required />
+        <br>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required minlength="8""/>
+        <br>
+
+        <div>
+        <label for="feedback" id="feedback" name="feedback">Feedback</label>
+        <select id="feedback" name="feedback">
+            <option value="comments">Comments</option>
+            <option value="questions">Questions</option>
+            <option value="concerns">Concerns</option>
+        </select>
+        </div>
+        
+        <fieldset>
+            <legend>Preffered Contact Method</legend>
+            <label for="email">
+                <input type="radio" id="email" name="contact" value="email" checked>
+                Email
+            </label>
+
+            <label for="phone">
+                <input type="radio" id="phone" name="contact" value="phone">
+                Phone
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Choose Interests</legend>
+            <label for="coding">
+                <input type="checkbox" id="coding" name="interests" value="coding">Coding
+            </label>
+
+            <label for="networking">
+                <input type="checkbox" id="networking" name="interests" value="networking">Networking
+            </label>
+
+            <label for="styling">
+                <input type="checkbox" id="styling" name="interests" value="styling">Styling
+            </label>
+        </fieldset>
+
+        <label for="message">
+            <textarea id="message" name="message" rows="4" cols="50" placeholder="Type any comments here..."></textarea>
+        </label>
+
+        <div>
+        <button id="submit-button" type="submit">Submit</button>
+        </div>  
+
+
+    </form>
+</body>
+</html>
